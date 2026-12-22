@@ -15,5 +15,5 @@ Déposer ici une vidéo par palier de « Poids total soulevé », avec exactemen
 | 1 000 t · Atlas | `poids-9-atlas.mp4` |
 
 Format conseillé : MP4 (H.264), quelques secondes, moins de 2 Mo. Les cartes sont
-au format 4:5 (portrait) : la vidéo est recadrée au centre. Le son est coupé.
+au format 18:25 (720 × 1000) : une vidéo d'un autre format est recadrée au centre. Le son est coupé.
 Tant qu'un fichier manque, la carte affiche l'emoji du palier.
